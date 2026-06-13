@@ -6,4 +6,7 @@ Both of these aforementioned tasks didn't happen in the previous 2 branches (nam
 
 Anyways hopefully it works. (will update with "It worked" if it does)
 
+
+IT WORKED!!!! (partially), The content of this read me file showed up from the first try (HOORAY!!, so it is true not saving before you add was the reason, from next time onwards will prolly shift to autosave after i build up good saving habit first), but all the files from the main branch and previous branches is still here despite only adding this file in this branch, idk maybe this is how branches work. Will have to inspect deeper on it later.
+
 --end--
